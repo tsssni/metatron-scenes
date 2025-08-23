@@ -5158,7 +5158,7 @@
         "entity": "/hierarchy/camera",
         "type": "camera",
         "serialized": {
-            "spp": 256
+            "spp": 1024
         }
     },
     {
