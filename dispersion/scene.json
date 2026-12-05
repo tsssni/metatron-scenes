@@ -1,122 +1,211 @@
 [
     {
         "entity": "/hierarchy/light/env",
-        "type": "local_transform",
+        "type": "mtt::render::Local_Transform",
         "serialized": {
-            "translation": [0.0, 0.0, 0.0],
-            "scaling": [1.0, 1.0, 1.0],
-            "rotation": [0.0, 1.0, 0.0, 0.0]
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ]
         }
     },
     {
         "entity": "/hierarchy/shape/floor",
-        "type": "local_transform",
+        "type": "mtt::render::Local_Transform",
         "serialized": {
-            "translation": [0.0, 0.0, 0.0],
-            "scaling": [1.0, 1.0, 1.0],
-            "rotation": [0.7071, 0.0, 0.0, 0.7071]
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.7071,
+                0.0,
+                0.0,
+                0.7071
+            ]
         }
     },
     {
         "entity": "/hierarchy/shape/inner",
-        "type": "local_transform",
+        "type": "mtt::render::Local_Transform",
         "serialized": {
-            "translation": [0.0, 0.0, 0.0],
-            "scaling": [1.0, 1.0, 1.0],
-            "rotation": [0.7071, 0.0, 0.0, 0.7071]
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.7071,
+                0.0,
+                0.0,
+                0.7071
+            ]
         }
     },
     {
         "entity": "/hierarchy/shape/outer",
-        "type": "local_transform",
+        "type": "mtt::render::Local_Transform",
         "serialized": {
-            "translation": [0.0, 0.0, 0.0],
-            "scaling": [1.0, 1.0, 1.0],
-            "rotation": [0.7071, 0.0, 0.0, 0.7071]
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.7071,
+                0.0,
+                0.0,
+                0.7071
+            ]
         }
     },
     {
         "entity": "/hierarchy/shape/base",
-        "type": "local_transform",
+        "type": "mtt::render::Local_Transform",
         "serialized": {
-            "translation": [0.0, 0.0, 0.0],
-            "scaling": [1.0, 1.0, 1.0],
-            "rotation": [0.7071, 0.0, 0.0, 0.7071]
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.7071,
+                0.0,
+                0.0,
+                0.7071
+            ]
         }
     },
     {
         "entity": "/hierarchy/camera",
-        "type": "look_at_transform",
+        "type": "mtt::render::Look_At_Transform",
         "serialized": {
-            "position": [0, 1, -1],
-            "look_at": [0, 0, 0],
-            "up": [0.0, 1.0, 0.0]
+            "position": [
+                0,
+                1,
+                -1
+            ],
+            "look_at": [
+                0,
+                0,
+                0
+            ],
+            "up": [
+                0.0,
+                1.0,
+                0.0
+            ]
         }
     },
     {
         "entity": "/spectrum/floor/x",
-        "type": "rgb_spectrum",
+        "type": "mtt::render::Rgb_Spectrum",
         "serialized": {
-            "c": [0.725, 0.71, 0.68],
-            "type": "albedo"
+            "type": "albedo",
+            "rgb": [
+                0.725,
+                0.71,
+                0.68
+            ]
         }
     },
     {
         "entity": "/spectrum/floor/y",
-        "type": "rgb_spectrum",
+        "type": "mtt::render::Rgb_Spectrum",
         "serialized": {
-            "c": [0.325, 0.31, 0.25],
-            "type": "albedo"
+            "type": "albedo",
+            "rgb": [
+                0.325,
+                0.31,
+                0.25
+            ]
         }
     },
     {
         "entity": "/spectrum/kernel/reflectance",
-        "type": "rgb_spectrum",
+        "type": "mtt::render::Rgb_Spectrum",
         "serialized": {
-            "c": [1.0, 1.0, 1.0],
-            "type": "albedo"
+            "type": "albedo",
+            "rgb": [
+                1.0,
+                1.0,
+                1.0
+            ]
         }
     },
     {
         "entity": "/shape/floor",
-        "type": "mesh",
+        "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/floor.obj"
+            "path": "model/floor.ply"
         }
     },
     {
         "entity": "/shape/inner",
-        "type": "mesh",
+        "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/inner.obj"
+            "path": "model/inner.ply"
         }
     },
     {
         "entity": "/shape/outer",
-        "type": "mesh",
+        "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/outer.obj"
+            "path": "model/outer.ply"
         }
     },
     {
         "entity": "/shape/base",
-        "type": "mesh",
+        "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/base.obj"
+            "path": "model/base.ply"
         }
     },
     {
         "entity": "/texture/env",
-        "type": "image_spectrum_texture",
+        "type": "mtt::render::Image_Spectrum_Texture",
         "serialized": {
-            "path": "texture/env.exr",
+            "path": "texture/env.ktx2",
             "type": "illuminant",
-            "distr": "spherical"
+            "distribution": "spherical"
         }
     },
     {
         "entity": "/texture/floor/reflectance",
-        "type": "checkerboard_texture",
+        "type": "mtt::render::Checkerboard_Texture",
         "serialized": {
             "x": "/spectrum/floor/x",
             "y": "/spectrum/floor/y"
@@ -124,28 +213,33 @@
     },
     {
         "entity": "/texture/shell/alpha",
-        "type": "constant_vector_texture",
+        "type": "mtt::render::Constant_Vector_Texture",
         "serialized": {
-            "x": [0.01, 0.01, 0.01, 0.01]
+            "x": [
+                0.01,
+                0.01,
+                0.01,
+                0.01
+            ]
         }
     },
     {
         "entity": "/texture/kernel/reflectance",
-        "type": "constant_spectrum_texture",
+        "type": "mtt::render::Constant_Spectrum_Texture",
         "serialized": {
             "x": "/spectrum/kernel/reflectance"
         }
     },
     {
         "entity": "/material/floor",
-        "type": "physical_material",
+        "type": "mtt::render::Physical_Material",
         "serialized": {
             "reflectance": "/texture/floor/reflectance"
         }
     },
     {
         "entity": "/material/shell",
-        "type": "physical_material",
+        "type": "mtt::render::Physical_Material",
         "serialized": {
             "eta": "/texture/eta/glass-SF11",
             "alpha": "/texture/shell/alpha"
@@ -153,14 +247,14 @@
     },
     {
         "entity": "/material/kernel",
-        "type": "physical_material",
+        "type": "mtt::render::Physical_Material",
         "serialized": {
             "reflectance": "/texture/kernel/reflectance"
         }
     },
     {
         "entity": "/divider/floor",
-        "type": "divider",
+        "type": "mtt::render::Divider",
         "serialized": {
             "shape": "/shape/floor",
             "material": "/material/floor",
@@ -169,7 +263,7 @@
     },
     {
         "entity": "/divider/inner",
-        "type": "divider",
+        "type": "mtt::render::Divider",
         "serialized": {
             "shape": "/shape/inner",
             "material": "/material/kernel",
@@ -178,7 +272,7 @@
     },
     {
         "entity": "/divider/outer",
-        "type": "divider",
+        "type": "mtt::render::Divider",
         "serialized": {
             "shape": "/shape/outer",
             "material": "/material/shell",
@@ -187,7 +281,7 @@
     },
     {
         "entity": "/divider/base",
-        "type": "divider",
+        "type": "mtt::render::Divider",
         "serialized": {
             "shape": "/shape/base",
             "material": "/material/shell",
@@ -196,46 +290,46 @@
     },
     {
         "entity": "/hierarchy/light/env",
-        "type": "environment_light",
+        "type": "mtt::render::Environment_Light",
         "serialized": {
             "env_map": "/texture/env"
         }
     },
     {
         "entity": "/integrator",
-        "type": "restir_integrator",
+        "type": "mtt::render::Radiative_Integrator",
         "serialized": {
-            "reuse_iterations": 1
+            "volumetric": false
         }
     },
     {
         "entity": "/accel",
-        "type": "hwbvh",
+        "type": "mtt::render::Acceleration",
         "serialized": {}
     },
     {
         "entity": "/emitter",
-        "type": "uniform_emitter",
+        "type": "mtt::render::Uniform_Emitter",
         "serialized": {}
     },
     {
         "entity": "/sampler",
-        "type": "z_sobol_sampler",
+        "type": "mtt::render::Z_Sobol_Sampler",
         "serialized": {}
     },
     {
         "entity": "/filter",
-        "type": "lanczos_filter",
+        "type": "mtt::render::Lanczos_Filter",
         "serialized": {}
     },
     {
         "entity": "/lens",
-        "type": "thin_lens",
+        "type": "mtt::render::Thin_Lens",
         "serialized": {}
     },
     {
         "entity": "/film",
-        "type": "film",
+        "type": "mtt::render::Film",
         "serialized": {
             "depth": 64,
             "spp": 8192
