@@ -170,28 +170,28 @@
         "entity": "/shape/floor",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/floor.ply"
+            "path": "model/floor.mttmesh"
         }
     },
     {
         "entity": "/shape/inner",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/inner.ply"
+            "path": "model/inner.mttmesh"
         }
     },
     {
         "entity": "/shape/outer",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/outer.ply"
+            "path": "model/outer.mttmesh"
         }
     },
     {
         "entity": "/shape/base",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/base.ply"
+            "path": "model/base.mttmesh"
         }
     },
     {
@@ -301,16 +301,6 @@
         "serialized": {
             "volumetric": false
         }
-    },
-    {
-        "entity": "/accel",
-        "type": "mtt::render::Acceleration",
-        "serialized": {}
-    },
-    {
-        "entity": "/emitter",
-        "type": "mtt::render::Uniform_Emitter",
-        "serialized": {}
     },
     {
         "entity": "/sampler",

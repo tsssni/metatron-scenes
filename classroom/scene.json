@@ -2275,553 +2275,553 @@
         "entity": "/shape/Walls",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh036.ply"
+            "path": "model/Mesh036.mttmesh"
         }
     },
     {
         "entity": "/shape/FluorescentTube",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh048.ply"
+            "path": "model/Mesh048.mttmesh"
         }
     },
     {
         "entity": "/shape/CeilingLight",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh062.ply"
+            "path": "model/Mesh062.mttmesh"
         }
     },
     {
         "entity": "/shape/FluorescentTube0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh038.ply"
+            "path": "model/Mesh038.mttmesh"
         }
     },
     {
         "entity": "/shape/Black",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh054.ply"
+            "path": "model/Mesh054.mttmesh"
         }
     },
     {
         "entity": "/shape/Black0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh077.ply"
+            "path": "model/Mesh077.mttmesh"
         }
     },
     {
         "entity": "/shape/BlackPlastic",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh052.ply"
+            "path": "model/Mesh052.mttmesh"
         }
     },
     {
         "entity": "/shape/Black1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh061.ply"
+            "path": "model/Mesh061.mttmesh"
         }
     },
     {
         "entity": "/shape/Projector",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh031.ply"
+            "path": "model/Mesh031.mttmesh"
         }
     },
     {
         "entity": "/shape/Projector0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh030.ply"
+            "path": "model/Mesh030.mttmesh"
         }
     },
     {
         "entity": "/shape/Black2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh057.ply"
+            "path": "model/Mesh057.mttmesh"
         }
     },
     {
         "entity": "/shape/Walls0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh023.ply"
+            "path": "model/Mesh023.mttmesh"
         }
     },
     {
         "entity": "/shape/Walls1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh027.ply"
+            "path": "model/Mesh027.mttmesh"
         }
     },
     {
         "entity": "/shape/Bin2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh047.ply"
+            "path": "model/Mesh047.mttmesh"
         }
     },
     {
         "entity": "/shape/Boxes1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh049.ply"
+            "path": "model/Mesh049.mttmesh"
         }
     },
     {
         "entity": "/shape/Black3",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh022.ply"
+            "path": "model/Mesh022.mttmesh"
         }
     },
     {
         "entity": "/shape/Black4",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh029.ply"
+            "path": "model/Mesh029.mttmesh"
         }
     },
     {
         "entity": "/shape/Whiteboard",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh033.ply"
+            "path": "model/Mesh033.mttmesh"
         }
     },
     {
         "entity": "/shape/Walls2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh040.ply"
+            "path": "model/Mesh040.mttmesh"
         }
     },
     {
         "entity": "/shape/Black5",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh028.ply"
+            "path": "model/Mesh028.mttmesh"
         }
     },
     {
         "entity": "/shape/ProjectorScreen",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh076.ply"
+            "path": "model/Mesh076.mttmesh"
         }
     },
     {
         "entity": "/shape/ScreenEnds",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh050.ply"
+            "path": "model/Mesh050.mttmesh"
         }
     },
     {
         "entity": "/shape/FlagBase",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh055.ply"
+            "path": "model/Mesh055.mttmesh"
         }
     },
     {
         "entity": "/shape/FoamEraser",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh053.ply"
+            "path": "model/Mesh053.mttmesh"
         }
     },
     {
         "entity": "/shape/ChalkHolder",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh058.ply"
+            "path": "model/Mesh058.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairWood",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh060.ply"
+            "path": "model/Mesh060.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairStainless",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh063.ply"
+            "path": "model/Mesh063.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairFrame",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh064.ply"
+            "path": "model/Mesh064.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairWood0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh037.ply"
+            "path": "model/Mesh037.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairWood1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh067.ply"
+            "path": "model/Mesh067.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairWood2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh073.ply"
+            "path": "model/Mesh073.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairWood3",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh024.ply"
+            "path": "model/Mesh024.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairWood4",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh041.ply"
+            "path": "model/Mesh041.mttmesh"
         }
     },
     {
         "entity": "/shape/Rubber",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh026.ply"
+            "path": "model/Mesh026.mttmesh"
         }
     },
     {
         "entity": "/shape/ChairWood5",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh069.ply"
+            "path": "model/Mesh069.mttmesh"
         }
     },
     {
         "entity": "/shape/Floor",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh035.ply"
+            "path": "model/Mesh035.mttmesh"
         }
     },
     {
         "entity": "/shape/WoodFrame",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh043.ply"
+            "path": "model/Mesh043.mttmesh"
         }
     },
     {
         "entity": "/shape/Whiteboard2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh072.ply"
+            "path": "model/Mesh072.mttmesh"
         }
     },
     {
         "entity": "/shape/StickyNote1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh045.ply"
+            "path": "model/Mesh045.mttmesh"
         }
     },
     {
         "entity": "/shape/StickyNote2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh044.ply"
+            "path": "model/Mesh044.mttmesh"
         }
     },
     {
         "entity": "/shape/RedPencil",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh074.ply"
+            "path": "model/Mesh074.mttmesh"
         }
     },
     {
         "entity": "/shape/BluePencil",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh070.ply"
+            "path": "model/Mesh070.mttmesh"
         }
     },
     {
         "entity": "/shape/GreenPencil",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh078.ply"
+            "path": "model/Mesh078.mttmesh"
         }
     },
     {
         "entity": "/shape/Whiteboard3",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh021.ply"
+            "path": "model/Mesh021.mttmesh"
         }
     },
     {
         "entity": "/shape/WhiteboardFrame",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh018.ply"
+            "path": "model/Mesh018.mttmesh"
         }
     },
     {
         "entity": "/shape/Lectern",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh017.ply"
+            "path": "model/Mesh017.mttmesh"
         }
     },
     {
         "entity": "/shape/Lectern0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh066.ply"
+            "path": "model/Mesh066.mttmesh"
         }
     },
     {
         "entity": "/shape/Lectern1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh056.ply"
+            "path": "model/Mesh056.mttmesh"
         }
     },
     {
         "entity": "/shape/Lectern2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh016.ply"
+            "path": "model/Mesh016.mttmesh"
         }
     },
     {
         "entity": "/shape/Lectern3",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh015.ply"
+            "path": "model/Mesh015.mttmesh"
         }
     },
     {
         "entity": "/shape/Hallway",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh014.ply"
+            "path": "model/Mesh014.mttmesh"
         }
     },
     {
         "entity": "/shape/WoodFrame0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh025.ply"
+            "path": "model/Mesh025.mttmesh"
         }
     },
     {
         "entity": "/shape/Whiteboard20",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh046.ply"
+            "path": "model/Mesh046.mttmesh"
         }
     },
     {
         "entity": "/shape/BluePencil0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh012.ply"
+            "path": "model/Mesh012.mttmesh"
         }
     },
     {
         "entity": "/shape/GreenPencil0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh011.ply"
+            "path": "model/Mesh011.mttmesh"
         }
     },
     {
         "entity": "/shape/GreenPencil1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh010.ply"
+            "path": "model/Mesh010.mttmesh"
         }
     },
     {
         "entity": "/shape/GreenPencil2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh009.ply"
+            "path": "model/Mesh009.mttmesh"
         }
     },
     {
         "entity": "/shape/BluePencil1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh008.ply"
+            "path": "model/Mesh008.mttmesh"
         }
     },
     {
         "entity": "/shape/RedPencil0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh059.ply"
+            "path": "model/Mesh059.mttmesh"
         }
     },
     {
         "entity": "/shape/Bookshelf",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh065.ply"
+            "path": "model/Mesh065.mttmesh"
         }
     },
     {
         "entity": "/shape/StickyNote3",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh032.ply"
+            "path": "model/Mesh032.mttmesh"
         }
     },
     {
         "entity": "/shape/StickyNote4",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh007.ply"
+            "path": "model/Mesh007.mttmesh"
         }
     },
     {
         "entity": "/shape/StickyNote5",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh075.ply"
+            "path": "model/Mesh075.mttmesh"
         }
     },
     {
         "entity": "/shape/StickyNote6",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh071.ply"
+            "path": "model/Mesh071.mttmesh"
         }
     },
     {
         "entity": "/shape/StickyNote7",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh039.ply"
+            "path": "model/Mesh039.mttmesh"
         }
     },
     {
         "entity": "/shape/StickyNote8",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh006.ply"
+            "path": "model/Mesh006.mttmesh"
         }
     },
     {
         "entity": "/shape/Black6",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh051.ply"
+            "path": "model/Mesh051.mttmesh"
         }
     },
     {
         "entity": "/shape/FlagRed",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh013.ply"
+            "path": "model/Mesh013.mttmesh"
         }
     },
     {
         "entity": "/shape/FlagWhite",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh005.ply"
+            "path": "model/Mesh005.mttmesh"
         }
     },
     {
         "entity": "/shape/Walls3",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh042.ply"
+            "path": "model/Mesh042.mttmesh"
         }
     },
     {
         "entity": "/shape/Speakers",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh003.ply"
+            "path": "model/Mesh003.mttmesh"
         }
     },
     {
         "entity": "/shape/FluorescentTube1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh020.ply"
+            "path": "model/Mesh020.mttmesh"
         }
     },
     {
         "entity": "/shape/CeilingLight0",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh002.ply"
+            "path": "model/Mesh002.mttmesh"
         }
     },
     {
         "entity": "/shape/Wall",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh019.ply"
+            "path": "model/Mesh019.mttmesh"
         }
     },
     {
         "entity": "/shape/WindowFrame",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh068.ply"
+            "path": "model/Mesh068.mttmesh"
         }
     },
     {
         "entity": "/shape/Bin1",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh001.ply"
+            "path": "model/Mesh001.mttmesh"
         }
     },
     {
         "entity": "/shape/Boxes10",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh004.ply"
+            "path": "model/Mesh004.mttmesh"
         }
     },
     {
         "entity": "/shape/Boxes2",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh034.ply"
+            "path": "model/Mesh034.mttmesh"
         }
     },
     {
         "entity": "/shape/Boxes11",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/Mesh000.ply"
+            "path": "model/Mesh000.mttmesh"
         }
     },
     {
@@ -2836,8 +2836,7 @@
         "type": "mtt::render::Image_Spectrum_Texture",
         "serialized": {
             "path": "texture/wood1.ktx2",
-            "type": "albedo",
-            "distribution": "none"
+            "type": "albedo"
         }
     },
     {
@@ -3084,8 +3083,7 @@
         "type": "mtt::render::Image_Spectrum_Texture",
         "serialized": {
             "path": "texture/wood2.ktx2",
-            "type": "albedo",
-            "distribution": "none"
+            "type": "albedo"
         }
     },
     {
@@ -3131,8 +3129,7 @@
         "type": "mtt::render::Image_Spectrum_Texture",
         "serialized": {
             "path": "texture/blackboard.ktx2",
-            "type": "albedo",
-            "distribution": "none"
+            "type": "albedo"
         }
     },
     {
@@ -4278,16 +4275,6 @@
         "serialized": {
             "volumetric": false
         }
-    },
-    {
-        "entity": "/accel",
-        "type": "mtt::render::Acceleration",
-        "serialized": {}
-    },
-    {
-        "entity": "/emitter",
-        "type": "mtt::render::Uniform_Emitter",
-        "serialized": {}
     },
     {
         "entity": "/sampler",

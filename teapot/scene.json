@@ -242,35 +242,35 @@
         "entity": "/shape/floor",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/floor.ply"
+            "path": "model/floor.mttmesh"
         }
     },
     {
         "entity": "/shape/lid",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/lid.ply"
+            "path": "model/lid.mttmesh"
         }
     },
     {
         "entity": "/shape/body",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/body.ply"
+            "path": "model/body.mttmesh"
         }
     },
     {
         "entity": "/shape/int",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/int.ply"
+            "path": "model/int.mttmesh"
         }
     },
     {
         "entity": "/shape/ext",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/ext.ply"
+            "path": "model/ext.mttmesh"
         }
     },
     {
@@ -422,16 +422,6 @@
     {
         "entity": "/integrator",
         "type": "mtt::render::Radiative_Integrator",
-        "serialized": {}
-    },
-    {
-        "entity": "/accel",
-        "type": "mtt::render::Acceleration",
-        "serialized": {}
-    },
-    {
-        "entity": "/emitter",
-        "type": "mtt::render::Uniform_Emitter",
         "serialized": {}
     },
     {

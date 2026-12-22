@@ -136,14 +136,14 @@
         "entity": "/shape/square",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/square.ply"
+            "path": "model/square.mttmesh"
         }
     },
     {
         "entity": "/shape/box",
         "type": "mtt::render::Mesh",
         "serialized": {
-            "path": "model/box.ply"
+            "path": "model/box.mttmesh"
         }
     },
     {
@@ -223,16 +223,6 @@
     {
         "entity": "/integrator",
         "type": "mtt::render::Radiative_Integrator",
-        "serialized": {}
-    },
-    {
-        "entity": "/accel",
-        "type": "mtt::render::Acceleration",
-        "serialized": {}
-    },
-    {
-        "entity": "/emitter",
-        "type": "mtt::render::Uniform_Emitter",
         "serialized": {}
     },
     {
