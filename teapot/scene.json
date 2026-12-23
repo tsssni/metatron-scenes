@@ -436,11 +436,9 @@
     },
     {
         "entity": "/lens",
-        "type": "mtt::render::Thin_Lens",
+        "type": "mtt::render::Pinhole_Lens",
         "serialized": {
-            "aperture": 5.6,
-            "focal_length": 0.05,
-            "focus_distance": 10.0
+            "focal_distance": 0.05
         }
     },
     {

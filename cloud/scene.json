@@ -150,7 +150,8 @@
         "entity": "/medium/cloud",
         "type": "mtt::render::Nanovdb_Volume",
         "serialized": {
-            "path": "volume/disney-cloud.nvdb"
+            "path": "volume/disney-cloud.nvdb",
+            "scale": 4
         }
     },
     {
@@ -166,8 +167,7 @@
                 64,
                 64
             ],
-            "density": "/medium/cloud",
-            "density_scale": 4
+            "density": "/medium/cloud"
         }
     },
     {
@@ -237,7 +237,7 @@
     },
     {
         "entity": "/lens",
-        "type": "mtt::render::Thin_Lens",
+        "type": "mtt::render::Pinhole_Lens",
         "serialized": {}
     },
     {
