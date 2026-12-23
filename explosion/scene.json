@@ -1,0 +1,299 @@
+[
+    {
+        "entity": "/hierarchy/camera",
+        "type": "mtt::render::Look_At_Transform",
+        "serialized": {
+            "position": [
+                0.0,
+                20.0,
+                120.0
+            ],
+            "look_at": [
+                -0.5,
+                30.0,
+                0.0
+            ],
+            "up": [
+                0.0,
+                1.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/ground",
+        "type": "mtt::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.0,
+                -4.01,
+                0.0
+            ],
+            "scaling": [
+                1000.0,
+                1000.0,
+                1000.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/bound",
+        "type": "mtt::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.487805,
+                38.548780,
+                0.0
+            ],
+            "scaling": [
+                19.634146,
+                42.548780,
+                18.658537
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/medium/explosion",
+        "type": "mtt::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/light/sky",
+        "type": "mtt::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    {
+        "entity": "/spectrum/ground/reflectance",
+        "type": "mtt::render::Rgb_Spectrum",
+        "serialized": {
+            "type": "albedo",
+            "rgb": [
+                0.3,
+                0.3,
+                0.3
+            ]
+        }
+    },
+    {
+        "entity": "/spectrum/ground/eta",
+        "type": "mtt::render::Constant_Spectrum",
+        "serialized": {
+            "x": 1.5
+        }
+    },
+    {
+        "entity": "/spectrum/sigma-a",
+        "type": "mtt::render::Constant_Spectrum",
+        "serialized": {
+            "x": 10.0
+        }
+    },
+    {
+        "entity": "/spectrum/sigma-s",
+        "type": "mtt::render::Constant_Spectrum",
+        "serialized": {
+            "x": 10.0
+        }
+    },
+    {
+        "entity": "/shape/square",
+        "type": "mtt::render::Mesh",
+        "serialized": {
+            "path": "model/square.mttmesh"
+        }
+    },
+    {
+        "entity": "/shape/box",
+        "type": "mtt::render::Mesh",
+        "serialized": {
+            "path": "model/box.mttmesh"
+        }
+    },
+    {
+        "entity": "/volume/density",
+        "type": "mtt::render::Nanovdb_Volume",
+        "serialized": {
+            "path": "volume/fire.nvdb",
+            "grid": "density"
+        }
+    },
+    {
+        "entity": "/volume/temperature",
+        "type": "mtt::render::Nanovdb_Volume",
+        "serialized": {
+            "path": "volume/fire.nvdb",
+            "grid": "temperature",
+            "scale": 100.0
+        }
+    },
+    {
+        "entity": "/medium/explosion",
+        "type": "mtt::render::Heterogeneous_Medium",
+        "serialized": {
+            "phase": {
+                "g": 0.0
+            },
+            "sigma_a": "/spectrum/sigma-a",
+            "sigma_s": "/spectrum/sigma-s",
+            "dimensions": [
+                64,
+                64,
+                64
+            ],
+            "density": "/volume/density",
+            "temperature": "/volume/temperature"
+        }
+    },
+    {
+        "entity": "/texture/ground/reflectance",
+        "type": "mtt::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/ground/reflectance"
+        }
+    },
+    {
+        "entity": "/texture/ground/eta",
+        "type": "mtt::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/ground/eta"
+        }
+    },
+    {
+        "entity": "/texture/ground/alpha",
+        "type": "mtt::render::Constant_Vector_Texture",
+        "serialized": {
+            "x": [
+                0.02,
+                0.02,
+                0.02,
+                0.02
+            ]
+        }
+    },
+    {
+        "entity": "/material/ground",
+        "type": "mtt::render::Physical_Material",
+        "serialized": {
+            "reflectance": "/texture/ground/reflectance",
+            "eta": "/texture/ground/eta",
+            "alpha": "/texture/ground/alpha"
+        }
+    },
+    {
+        "entity": "/material/explosion",
+        "type": "mtt::render::Interface_Material",
+        "serialized": {}
+    },
+    {
+        "entity": "/divider/ground",
+        "type": "mtt::render::Divider",
+        "serialized": {
+            "shape": "/shape/square",
+            "material": "/material/ground",
+            "local_to_render": "/hierarchy/shape/ground"
+        }
+    },
+    {
+        "entity": "/divider/explosion",
+        "type": "mtt::render::Divider",
+        "serialized": {
+            "shape": "/shape/box",
+            "int_medium": "/medium/explosion",
+            "material": "/material/explosion",
+            "local_to_render": "/hierarchy/shape/bound",
+            "int_to_render": "/hierarchy/medium/explosion"
+        }
+    },
+    {
+        "entity": "/hierarchy/light/sky",
+        "type": "mtt::render::Atmosphere_Light",
+        "serialized": {
+            "direction": [
+                0.7,
+                0.8
+            ],
+            "turbidity": 1.5,
+            "albedo": 0.2
+        }
+    },
+    {
+        "entity": "/integrator",
+        "type": "mtt::render::Radiative_Integrator",
+        "serialized": {}
+    },
+    {
+        "entity": "/sampler",
+        "type": "mtt::render::Z_Sobol_Sampler",
+        "serialized": {}
+    },
+    {
+        "entity": "/filter",
+        "type": "mtt::render::Lanczos_Filter",
+        "serialized": {}
+    },
+    {
+        "entity": "/lens",
+        "type": "mtt::render::Pinhole_Lens",
+        "serialized": {
+            "focal_distance": 0.026
+        }
+    },
+    {
+        "entity": "/film",
+        "type": "mtt::render::Film",
+        "serialized": {
+            "image_size": [
+                1300,
+                1800
+            ],
+            "depth": 64,
+            "spp": 1024
+        }
+    }
+]

@@ -314,7 +314,7 @@
     },
     {
         "entity": "/lens",
-        "type": "mtt::render::Thin_Lens",
+        "type": "mtt::render::Pinhole_Lens",
         "serialized": {}
     },
     {
