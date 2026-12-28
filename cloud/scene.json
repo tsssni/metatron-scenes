@@ -1,7 +1,7 @@
 [
     {
         "entity": "/hierarchy/camera",
-        "type": "mtt::render::Look_At_Transform",
+        "type": "mttr::render::Look_At_Transform",
         "serialized": {
             "position": [
                 648.064,
@@ -22,7 +22,7 @@
     },
     {
         "entity": "/hierarchy/shape/ground",
-        "type": "mtt::render::Local_Transform",
+        "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
                 0,
@@ -44,7 +44,7 @@
     },
     {
         "entity": "/hierarchy/shape/bound",
-        "type": "mtt::render::Local_Transform",
+        "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
                 -9.984,
@@ -66,7 +66,7 @@
     },
     {
         "entity": "/hierarchy/medium/cloud",
-        "type": "mtt::render::Local_Transform",
+        "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
                 0,
@@ -88,7 +88,7 @@
     },
     {
         "entity": "/hierarchy/light/sky",
-        "type": "mtt::render::Local_Transform",
+        "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
                 0,
@@ -110,7 +110,7 @@
     },
     {
         "entity": "/spectrum/reflectance",
-        "type": "mtt::render::Rgb_Spectrum",
+        "type": "mttr::render::Rgb_Spectrum",
         "serialized": {
             "type": "albedo",
             "rgb": [
@@ -122,7 +122,7 @@
     },
     {
         "entity": "/spectrum/sigma-s",
-        "type": "mtt::render::Rgb_Spectrum",
+        "type": "mttr::render::Rgb_Spectrum",
         "serialized": {
             "type": "unbounded",
             "rgb": [
@@ -134,21 +134,21 @@
     },
     {
         "entity": "/shape/square",
-        "type": "mtt::render::Mesh",
+        "type": "mttr::render::Mesh",
         "serialized": {
-            "path": "model/square.mttmesh"
+            "path": "model/square.mttrmesh"
         }
     },
     {
         "entity": "/shape/box",
-        "type": "mtt::render::Mesh",
+        "type": "mttr::render::Mesh",
         "serialized": {
-            "path": "model/box.mttmesh"
+            "path": "model/box.mttrmesh"
         }
     },
     {
         "entity": "/medium/cloud",
-        "type": "mtt::render::Nanovdb_Volume",
+        "type": "mttr::render::Nanovdb_Volume",
         "serialized": {
             "path": "volume/disney-cloud.nvdb",
             "scale": 4
@@ -156,42 +156,42 @@
     },
     {
         "entity": "/medium/cloud",
-        "type": "mtt::render::Heterogeneous_Medium",
+        "type": "mttr::render::Heterogeneous_Medium",
         "serialized": {
             "phase": {
                 "g": 0.877
             },
             "sigma_s": "/spectrum/sigma-s",
+            "density": "/medium/cloud",
             "dimensions": [
                 64,
                 64,
                 64
-            ],
-            "density": "/medium/cloud"
+            ]
         }
     },
     {
         "entity": "/texture/reflectance",
-        "type": "mtt::render::Constant_Spectrum_Texture",
+        "type": "mttr::render::Constant_Spectrum_Texture",
         "serialized": {
             "x": "/spectrum/reflectance"
         }
     },
     {
         "entity": "/material/ground",
-        "type": "mtt::render::Physical_Material",
+        "type": "mttr::render::Physical_Material",
         "serialized": {
             "reflectance": "/texture/reflectance"
         }
     },
     {
         "entity": "/material/cloud",
-        "type": "mtt::render::Interface_Material",
+        "type": "mttr::render::Interface_Material",
         "serialized": {}
     },
     {
         "entity": "/divider/ground",
-        "type": "mtt::render::Divider",
+        "type": "mttr::render::Divider",
         "serialized": {
             "shape": "/shape/square",
             "material": "/material/ground",
@@ -200,7 +200,7 @@
     },
     {
         "entity": "/divider/cloud",
-        "type": "mtt::render::Divider",
+        "type": "mttr::render::Divider",
         "serialized": {
             "shape": "/shape/box",
             "int_medium": "/medium/cloud",
@@ -211,7 +211,7 @@
     },
     {
         "entity": "/hierarchy/light/sky",
-        "type": "mtt::render::Atmosphere_Light",
+        "type": "mttr::render::Atmosphere_Light",
         "serialized": {
             "direction": [
                 0.6982009,
@@ -222,27 +222,27 @@
     },
     {
         "entity": "/integrator",
-        "type": "mtt::render::Radiative_Integrator",
+        "type": "mttr::render::Radiative_Integrator",
         "serialized": {}
     },
     {
         "entity": "/sampler",
-        "type": "mtt::render::Z_Sobol_Sampler",
+        "type": "mttr::render::Z_Sobol_Sampler",
         "serialized": {}
     },
     {
         "entity": "/filter",
-        "type": "mtt::render::Lanczos_Filter",
+        "type": "mttr::render::Lanczos_Filter",
         "serialized": {}
     },
     {
         "entity": "/lens",
-        "type": "mtt::render::Pinhole_Lens",
+        "type": "mttr::render::Pinhole_Lens",
         "serialized": {}
     },
     {
         "entity": "/film",
-        "type": "mtt::render::Film",
+        "type": "mttr::render::Film",
         "serialized": {
             "depth": 64,
             "spp": 2048
