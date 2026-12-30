@@ -223,7 +223,7 @@
     },
     {
         "entity": "/material/ground",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Rough_Plastic_Material",
         "serialized": {
             "reflectance": "/texture/ground/reflectance",
             "eta": "/texture/ground/eta",

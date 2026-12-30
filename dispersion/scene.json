@@ -232,14 +232,14 @@
     },
     {
         "entity": "/material/floor",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/floor/reflectance"
         }
     },
     {
         "entity": "/material/shell",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Rough_Dielectric_Material",
         "serialized": {
             "eta": "/texture/eta/glass-SF11",
             "alpha": "/texture/shell/alpha"
@@ -247,7 +247,7 @@
     },
     {
         "entity": "/material/kernel",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/kernel/reflectance"
         }

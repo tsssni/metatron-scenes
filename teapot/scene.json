@@ -330,35 +330,35 @@
     },
     {
         "entity": "/material/floor",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/floor/reflectance"
         }
     },
     {
         "entity": "/material/lid",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Dielectric_Material",
         "serialized": {
             "eta": "/texture/lid/eta"
         }
     },
     {
         "entity": "/material/body",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Dielectric_Material",
         "serialized": {
             "eta": "/texture/body/eta"
         }
     },
     {
         "entity": "/material/int",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Dielectric_Material",
         "serialized": {
             "eta": "/texture/int/eta"
         }
     },
     {
         "entity": "/material/ext",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Dielectric_Material",
         "serialized": {
             "eta": "/texture/ext/eta"
         }

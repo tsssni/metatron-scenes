@@ -3223,154 +3223,154 @@
     },
     {
         "entity": "/material/Walls",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Walls/reflectance"
         }
     },
     {
         "entity": "/material/Lectern",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Lectern/reflectance"
         }
     },
     {
         "entity": "/material/FlagRed",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/FlagRed/reflectance"
         }
     },
     {
         "entity": "/material/FlagWhite",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/FlagWhite/reflectance"
         }
     },
     {
         "entity": "/material/FlagBase",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/FlagBase/reflectance"
         }
     },
     {
         "entity": "/material/ChalkHolder",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/ChalkHolder/reflectance"
         }
     },
     {
         "entity": "/material/ProjectorScreen",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/ProjectorScreen/reflectance"
         }
     },
     {
         "entity": "/material/StickyNote1",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/StickyNote1/reflectance"
         }
     },
     {
         "entity": "/material/Whiteboard",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Whiteboard/reflectance"
         }
     },
     {
         "entity": "/material/StickyNote7",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/StickyNote7/reflectance"
         }
     },
     {
         "entity": "/material/StickyNote8",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/StickyNote8/reflectance"
         }
     },
     {
         "entity": "/material/Bin2",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Bin2/reflectance"
         }
     },
     {
         "entity": "/material/Boxes2",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Boxes2/reflectance"
         }
     },
     {
         "entity": "/material/Boxes1",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Boxes1/reflectance"
         }
     },
     {
         "entity": "/material/StickyNote4",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/StickyNote4/reflectance"
         }
     },
     {
         "entity": "/material/Whiteboard2",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Whiteboard2/reflectance"
         }
     },
     {
         "entity": "/material/BluePencil",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/BluePencil/reflectance"
         }
     },
     {
         "entity": "/material/GreenPencil",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/GreenPencil/reflectance"
         }
     },
     {
         "entity": "/material/RedPencil",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/RedPencil/reflectance"
         }
     },
     {
         "entity": "/material/Bookshelf",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Bookshelf/reflectance"
         }
     },
     {
         "entity": "/material/Hallway",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Hallway/reflectance"
         }
     },
     {
         "entity": "/material/CeilingLight",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Rough_Plastic_Material",
         "serialized": {
             "reflectance": "/texture/CeilingLight/reflectance",
             "eta": "/texture/CeilingLight/eta",
@@ -3379,14 +3379,14 @@
     },
     {
         "entity": "/material/Black",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Black/reflectance"
         }
     },
     {
         "entity": "/material/BlackPlastic",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Rough_Plastic_Material",
         "serialized": {
             "reflectance": "/texture/BlackPlastic/reflectance",
             "eta": "/texture/BlackPlastic/eta",
@@ -3395,28 +3395,28 @@
     },
     {
         "entity": "/material/Projector",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Projector/reflectance"
         }
     },
     {
         "entity": "/material/ScreenEnds",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/ScreenEnds/reflectance"
         }
     },
     {
         "entity": "/material/FoamEraser",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/FoamEraser/reflectance"
         }
     },
     {
         "entity": "/material/Whiteboard3",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Rough_Plastic_Material",
         "serialized": {
             "reflectance": "/texture/Whiteboard3/reflectance",
             "eta": "/texture/Whiteboard3/eta",
@@ -3425,7 +3425,7 @@
     },
     {
         "entity": "/material/ChairWood",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Rough_Plastic_Material",
         "serialized": {
             "reflectance": "/texture/ChairWood/reflectance",
             "eta": "/texture/ChairWood/eta",
@@ -3434,7 +3434,7 @@
     },
     {
         "entity": "/material/ChairFrame",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Rough_Conductor_Material",
         "serialized": {
             "eta": "/texture/eta/Al",
             "k": "/texture/k/Al",
@@ -3443,7 +3443,7 @@
     },
     {
         "entity": "/material/ChairStainless",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Conductor_Material",
         "serialized": {
             "eta": "/texture/eta/Al",
             "k": "/texture/k/Al"
@@ -3451,63 +3451,63 @@
     },
     {
         "entity": "/material/Floor",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Floor/reflectance"
         }
     },
     {
         "entity": "/material/WoodFrame",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/WoodFrame/reflectance"
         }
     },
     {
         "entity": "/material/WhiteboardFrame",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/WhiteboardFrame/reflectance"
         }
     },
     {
         "entity": "/material/StickyNote3",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/StickyNote3/reflectance"
         }
     },
     {
         "entity": "/material/StickyNote5",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/StickyNote5/reflectance"
         }
     },
     {
         "entity": "/material/StickyNote6",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/StickyNote6/reflectance"
         }
     },
     {
         "entity": "/material/Speakers",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Speakers/reflectance"
         }
     },
     {
         "entity": "/material/Wall",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Wall/reflectance"
         }
     },
     {
         "entity": "/material/WindowFrame",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Rough_Conductor_Material",
         "serialized": {
             "eta": "/texture/eta/Al",
             "k": "/texture/k/Al",
@@ -3516,21 +3516,21 @@
     },
     {
         "entity": "/material/Bin1",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Bin1/reflectance"
         }
     },
     {
         "entity": "/material/Rubber",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/Rubber/reflectance"
         }
     },
     {
         "entity": "/material/FluorescentTube",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Plastic_Material",
         "serialized": {
             "reflectance": "/texture/FluorescentTube/reflectance",
             "eta": "/texture/FluorescentTube/eta"
@@ -3538,7 +3538,7 @@
     },
     {
         "entity": "/material/StickyNote2",
-        "type": "mttr::render::Physical_Material",
+        "type": "mttr::render::Lambertian_Material",
         "serialized": {
             "reflectance": "/texture/StickyNote2/reflectance"
         }
