@@ -174,7 +174,7 @@
     },
     {
         "entity": "/medium/explosion",
-        "type": "mttr::render::Heterogeneous_Medium",
+        "type": "mttr::render::Blackbody_Medium",
         "serialized": {
             "phase": {
                 "g": 0.0
