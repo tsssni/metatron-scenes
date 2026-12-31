@@ -284,15 +284,6 @@
         }
     },
     {
-        "entity": "/texture/env",
-        "type": "mttr::render::Image_Spectrum_Texture",
-        "serialized": {
-            "path": "texture/env.ktx2",
-            "type": "illuminant",
-            "distribution": "spherical"
-        }
-    },
-    {
         "entity": "/texture/floor/reflectance",
         "type": "mttr::render::Checkerboard_Texture",
         "serialized": {
@@ -416,13 +407,16 @@
         "entity": "/hierarchy/light/env",
         "type": "mttr::render::Environment_Light",
         "serialized": {
-            "env_map": "/texture/env"
+            "path": "texture/env.ktx2"
         }
     },
     {
         "entity": "/integrator",
         "type": "mttr::render::Radiative_Integrator",
-        "serialized": {}
+        "serialized": {
+            "volumetric": true,
+            "differential": true
+        }
     },
     {
         "entity": "/sampler",

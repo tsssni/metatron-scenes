@@ -30,9 +30,9 @@
                 0.0
             ],
             "scaling": [
-                1000.0,
-                1000.0,
-                1000.0
+                20000.0,
+                1.0,
+                20000.0
             ],
             "rotation": [
                 0.0,
@@ -187,11 +187,6 @@
                 64,
                 64,
                 64
-            ],
-            "size": [
-                16,
-                16,
-                16
             ]
         }
     },
@@ -260,17 +255,22 @@
         "type": "mttr::render::Atmosphere_Light",
         "serialized": {
             "direction": [
-                0.7,
+                1.45,
                 0.8
             ],
-            "turbidity": 1.5,
-            "albedo": 0.2
+            "turbidity": 1.0,
+            "ozone": 1.2,
+            "albedo": 0.2,
+            "intensity": 0.8
         }
     },
     {
         "entity": "/integrator",
         "type": "mttr::render::Radiative_Integrator",
-        "serialized": {}
+        "serialized": {
+            "volumetric": true,
+            "relighting": true
+        }
     },
     {
         "entity": "/sampler",
@@ -298,7 +298,7 @@
                 1800
             ],
             "depth": 64,
-            "spp": 64
+            "spp": 65536
         }
     }
 ]

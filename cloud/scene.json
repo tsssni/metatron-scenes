@@ -214,16 +214,22 @@
         "type": "mttr::render::Atmosphere_Light",
         "serialized": {
             "direction": [
-                0.6982009,
+                1.42,
                 5.8468122
             ],
-            "aperture": 0.1919
+            "altitude": 2500.0,
+            "turbidity": 0.6,
+            "ozone": 1.2,
+            "aperture": 0.03,
+            "intensity": 2.0
         }
     },
     {
         "entity": "/integrator",
         "type": "mttr::render::Radiative_Integrator",
-        "serialized": {}
+        "serialized": {
+            "volumetric": true
+        }
     },
     {
         "entity": "/sampler",
@@ -238,14 +244,16 @@
     {
         "entity": "/lens",
         "type": "mttr::render::Pinhole_Lens",
-        "serialized": {}
+        "serialized": {
+            "focal_distance": 0.036
+        }
     },
     {
         "entity": "/film",
         "type": "mttr::render::Film",
         "serialized": {
-            "depth": 64,
-            "spp": 2048
+            "depth": 128,
+            "spp": 16384
         }
     }
 ]

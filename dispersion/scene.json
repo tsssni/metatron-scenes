@@ -1,6 +1,6 @@
 [
     {
-        "entity": "/hierarchy/light/env",
+        "entity": "/hierarchy/shape/table",
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
@@ -15,14 +15,14 @@
             ],
             "rotation": [
                 0.0,
-                1.0,
+                -0.0,
                 0.0,
-                0.0
+                1.0
             ]
         }
     },
     {
-        "entity": "/hierarchy/shape/floor",
+        "entity": "/hierarchy/shape/tube",
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
@@ -36,15 +36,15 @@
                 1.0
             ],
             "rotation": [
-                0.7071,
                 0.0,
+                -0.0,
                 0.0,
-                0.7071
+                1.0
             ]
         }
     },
     {
-        "entity": "/hierarchy/shape/inner",
+        "entity": "/hierarchy/shape/nozzle",
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
@@ -58,15 +58,15 @@
                 1.0
             ],
             "rotation": [
-                0.7071,
                 0.0,
+                -0.0,
                 0.0,
-                0.7071
+                1.0
             ]
         }
     },
     {
-        "entity": "/hierarchy/shape/outer",
+        "entity": "/hierarchy/shape/baffle",
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
@@ -80,15 +80,15 @@
                 1.0
             ],
             "rotation": [
-                0.7071,
                 0.0,
+                -0.0,
                 0.0,
-                0.7071
+                1.0
             ]
         }
     },
     {
-        "entity": "/hierarchy/shape/base",
+        "entity": "/hierarchy/shape/beam_light",
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
@@ -102,10 +102,186 @@
                 1.0
             ],
             "rotation": [
-                0.7071,
+                0.0,
+                -0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/studio_light",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
                 0.0,
                 0.0,
-                0.7071
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                -0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/prism1",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.0,
+                0.0,
+                0.19
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.01745240643728351,
+                0.0,
+                0.9998476951563913
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/prism2",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                -0.37,
+                0.0,
+                -0.35
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.0697564737441253,
+                0.0,
+                0.9975640502598242
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/prism3",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.56,
+                0.0,
+                -0.22
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                -0.1521233861899167,
+                0.0,
+                0.9883615104677607
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/card1",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                -0.8,
+                0.0,
+                0.85
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.9702957262759965,
+                0.0,
+                0.24192189559966767
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/card2",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.89,
+                0.0,
+                0.7
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.9876883405951378,
+                0.0,
+                -0.1564344650402308
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/card3",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                1.44,
+                0.0,
+                -0.28
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.8746197071393959,
+                0.0,
+                -0.484809620246337
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/card4",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                -1.28,
+                0.0,
+                -0.71
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.788010753606722,
+                0.0,
+                0.6156614753256583
             ]
         }
     },
@@ -114,14 +290,14 @@
         "type": "mttr::render::Look_At_Transform",
         "serialized": {
             "position": [
-                0,
-                1,
-                -1
+                0.05,
+                2.72,
+                -2.62
             ],
             "look_at": [
-                0,
-                0,
-                0
+                0.04,
+                0.06,
+                -0.02
             ],
             "up": [
                 0.0,
@@ -131,175 +307,404 @@
         }
     },
     {
-        "entity": "/spectrum/floor/x",
+        "entity": "/spectrum/table",
         "type": "mttr::render::Rgb_Spectrum",
         "serialized": {
             "type": "albedo",
             "rgb": [
-                0.725,
-                0.71,
-                0.68
-            ]
-        }
-    },
-    {
-        "entity": "/spectrum/floor/y",
-        "type": "mttr::render::Rgb_Spectrum",
-        "serialized": {
-            "type": "albedo",
-            "rgb": [
-                0.325,
-                0.31,
+                0.24,
+                0.24,
                 0.25
             ]
         }
     },
     {
-        "entity": "/spectrum/kernel/reflectance",
+        "entity": "/spectrum/card",
         "type": "mttr::render::Rgb_Spectrum",
         "serialized": {
             "type": "albedo",
             "rgb": [
-                1.0,
-                1.0,
-                1.0
+                0.85,
+                0.85,
+                0.85
             ]
         }
     },
     {
-        "entity": "/shape/floor",
-        "type": "mttr::render::Mesh",
+        "entity": "/spectrum/baffle",
+        "type": "mttr::render::Rgb_Spectrum",
         "serialized": {
-            "path": "model/floor.mttrmesh"
+            "type": "albedo",
+            "rgb": [
+                0.001,
+                0.001,
+                0.001
+            ]
         }
     },
     {
-        "entity": "/shape/inner",
-        "type": "mttr::render::Mesh",
+        "entity": "/spectrum/beam",
+        "type": "mttr::render::Rgb_Spectrum",
         "serialized": {
-            "path": "model/inner.mttrmesh"
-        }
-    },
-    {
-        "entity": "/shape/outer",
-        "type": "mttr::render::Mesh",
-        "serialized": {
-            "path": "model/outer.mttrmesh"
-        }
-    },
-    {
-        "entity": "/shape/base",
-        "type": "mttr::render::Mesh",
-        "serialized": {
-            "path": "model/base.mttrmesh"
-        }
-    },
-    {
-        "entity": "/texture/env",
-        "type": "mttr::render::Image_Spectrum_Texture",
-        "serialized": {
-            "path": "texture/env.ktx2",
             "type": "illuminant",
-            "distribution": "spherical"
+            "rgb": [
+                30000.0,
+                30000.0,
+                30000.0
+            ]
         }
     },
     {
-        "entity": "/texture/floor/reflectance",
-        "type": "mttr::render::Checkerboard_Texture",
+        "entity": "/spectrum/studio",
+        "type": "mttr::render::Rgb_Spectrum",
         "serialized": {
-            "x": "/spectrum/floor/x",
-            "y": "/spectrum/floor/y"
+            "type": "illuminant",
+            "rgb": [
+                2.2,
+                2.2,
+                2.2
+            ]
         }
     },
     {
-        "entity": "/texture/shell/alpha",
+        "entity": "/spectrum/table_eta",
+        "type": "mttr::render::Constant_Spectrum",
+        "serialized": {
+            "x": 1.5
+        }
+    },
+    {
+        "entity": "/spectrum/glass_eta",
+        "type": "mttr::render::Discrete_Spectrum",
+        "serialized": {
+            "path": "spectra/glass.eta.dspd"
+        }
+    },
+    {
+        "entity": "/shape/table",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/table.mttrmesh"
+        }
+    },
+    {
+        "entity": "/shape/prism",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/prism.mttrmesh"
+        }
+    },
+    {
+        "entity": "/shape/card",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/card.mttrmesh"
+        }
+    },
+    {
+        "entity": "/shape/tube",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/tube.mttrmesh"
+        }
+    },
+    {
+        "entity": "/shape/nozzle",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/nozzle.mttrmesh"
+        }
+    },
+    {
+        "entity": "/shape/baffle",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/baffle.mttrmesh"
+        }
+    },
+    {
+        "entity": "/shape/beam_light",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/beam_light.mttrmesh"
+        }
+    },
+    {
+        "entity": "/shape/studio_light",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/studio_light.mttrmesh"
+        }
+    },
+    {
+        "entity": "/texture/table",
+        "type": "mttr::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/table"
+        }
+    },
+    {
+        "entity": "/texture/table_eta",
+        "type": "mttr::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/table_eta"
+        }
+    },
+    {
+        "entity": "/texture/table_alpha",
         "type": "mttr::render::Constant_Vector_Texture",
         "serialized": {
             "x": [
-                0.01,
-                0.01,
-                0.01,
-                0.01
+                0.28,
+                0.28,
+                0.28,
+                0.28
             ]
         }
     },
     {
-        "entity": "/texture/kernel/reflectance",
+        "entity": "/texture/card",
         "type": "mttr::render::Constant_Spectrum_Texture",
         "serialized": {
-            "x": "/spectrum/kernel/reflectance"
+            "x": "/spectrum/card"
         }
     },
     {
-        "entity": "/material/floor",
+        "entity": "/texture/baffle",
+        "type": "mttr::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/baffle"
+        }
+    },
+    {
+        "entity": "/texture/beam",
+        "type": "mttr::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/beam"
+        }
+    },
+    {
+        "entity": "/texture/studio",
+        "type": "mttr::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/studio"
+        }
+    },
+    {
+        "entity": "/texture/glass_eta",
+        "type": "mttr::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/glass_eta"
+        }
+    },
+    {
+        "entity": "/texture/tube_alpha",
+        "type": "mttr::render::Constant_Vector_Texture",
+        "serialized": {
+            "x": [
+                0.12,
+                0.12,
+                0.12,
+                0.12
+            ]
+        }
+    },
+    {
+        "entity": "/texture/nozzle_alpha",
+        "type": "mttr::render::Constant_Vector_Texture",
+        "serialized": {
+            "x": [
+                0.16,
+                0.16,
+                0.16,
+                0.16
+            ]
+        }
+    },
+    {
+        "entity": "/material/table",
+        "type": "mttr::render::Rough_Plastic_Material",
+        "serialized": {
+            "reflectance": "/texture/table",
+            "eta": "/texture/table_eta",
+            "alpha": "/texture/table_alpha"
+        }
+    },
+    {
+        "entity": "/material/prism",
+        "type": "mttr::render::Dielectric_Material",
+        "serialized": {
+            "eta": "/texture/glass_eta"
+        }
+    },
+    {
+        "entity": "/material/card",
         "type": "mttr::render::Lambertian_Material",
         "serialized": {
-            "reflectance": "/texture/floor/reflectance"
+            "reflectance": "/texture/card"
         }
     },
     {
-        "entity": "/material/shell",
-        "type": "mttr::render::Rough_Dielectric_Material",
+        "entity": "/material/tube",
+        "type": "mttr::render::Rough_Conductor_Material",
         "serialized": {
-            "eta": "/texture/eta/glass-SF11",
-            "alpha": "/texture/shell/alpha"
+            "eta": "/texture/eta/Al",
+            "k": "/texture/k/Al",
+            "alpha": "/texture/tube_alpha"
         }
     },
     {
-        "entity": "/material/kernel",
+        "entity": "/material/nozzle",
+        "type": "mttr::render::Rough_Conductor_Material",
+        "serialized": {
+            "eta": "/texture/eta/Cu",
+            "k": "/texture/k/Cu",
+            "alpha": "/texture/nozzle_alpha"
+        }
+    },
+    {
+        "entity": "/material/baffle",
         "type": "mttr::render::Lambertian_Material",
         "serialized": {
-            "reflectance": "/texture/kernel/reflectance"
+            "reflectance": "/texture/baffle"
         }
     },
     {
-        "entity": "/divider/floor",
+        "entity": "/material/beam_light",
+        "type": "mttr::render::Lambertian_Material",
+        "serialized": {
+            "emission": "/texture/beam"
+        }
+    },
+    {
+        "entity": "/material/studio_light",
+        "type": "mttr::render::Lambertian_Material",
+        "serialized": {
+            "emission": "/texture/studio"
+        }
+    },
+    {
+        "entity": "/divider/table",
         "type": "mttr::render::Divider",
         "serialized": {
-            "shape": "/shape/floor",
-            "material": "/material/floor",
-            "local_to_render": "/hierarchy/shape/floor"
+            "shape": "/shape/table",
+            "material": "/material/table",
+            "local_to_render": "/hierarchy/shape/table"
         }
     },
     {
-        "entity": "/divider/inner",
+        "entity": "/divider/tube",
         "type": "mttr::render::Divider",
         "serialized": {
-            "shape": "/shape/inner",
-            "material": "/material/kernel",
-            "local_to_render": "/hierarchy/shape/inner"
+            "shape": "/shape/tube",
+            "material": "/material/tube",
+            "local_to_render": "/hierarchy/shape/tube"
         }
     },
     {
-        "entity": "/divider/outer",
+        "entity": "/divider/nozzle",
         "type": "mttr::render::Divider",
         "serialized": {
-            "shape": "/shape/outer",
-            "material": "/material/shell",
-            "local_to_render": "/hierarchy/shape/outer"
+            "shape": "/shape/nozzle",
+            "material": "/material/nozzle",
+            "local_to_render": "/hierarchy/shape/nozzle"
         }
     },
     {
-        "entity": "/divider/base",
+        "entity": "/divider/baffle",
         "type": "mttr::render::Divider",
         "serialized": {
-            "shape": "/shape/base",
-            "material": "/material/shell",
-            "local_to_render": "/hierarchy/shape/base"
+            "shape": "/shape/baffle",
+            "material": "/material/baffle",
+            "local_to_render": "/hierarchy/shape/baffle"
         }
     },
     {
-        "entity": "/hierarchy/light/env",
-        "type": "mttr::render::Environment_Light",
+        "entity": "/divider/beam_light",
+        "type": "mttr::render::Divider",
         "serialized": {
-            "env_map": "/texture/env"
+            "shape": "/shape/beam_light",
+            "material": "/material/beam_light",
+            "local_to_render": "/hierarchy/shape/beam_light"
+        }
+    },
+    {
+        "entity": "/divider/studio_light",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/studio_light",
+            "material": "/material/studio_light",
+            "local_to_render": "/hierarchy/shape/studio_light"
+        }
+    },
+    {
+        "entity": "/divider/prism1",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/prism",
+            "material": "/material/prism",
+            "local_to_render": "/hierarchy/shape/prism1"
+        }
+    },
+    {
+        "entity": "/divider/prism2",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/prism",
+            "material": "/material/prism",
+            "local_to_render": "/hierarchy/shape/prism2"
+        }
+    },
+    {
+        "entity": "/divider/prism3",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/prism",
+            "material": "/material/prism",
+            "local_to_render": "/hierarchy/shape/prism3"
+        }
+    },
+    {
+        "entity": "/divider/card1",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/card",
+            "material": "/material/card",
+            "local_to_render": "/hierarchy/shape/card1"
+        }
+    },
+    {
+        "entity": "/divider/card2",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/card",
+            "material": "/material/card",
+            "local_to_render": "/hierarchy/shape/card2"
+        }
+    },
+    {
+        "entity": "/divider/card3",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/card",
+            "material": "/material/card",
+            "local_to_render": "/hierarchy/shape/card3"
+        }
+    },
+    {
+        "entity": "/divider/card4",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/card",
+            "material": "/material/card",
+            "local_to_render": "/hierarchy/shape/card4"
         }
     },
     {
         "entity": "/integrator",
         "type": "mttr::render::Radiative_Integrator",
         "serialized": {
-            "volumetric": false
+            "emissive": true
         }
     },
     {
@@ -315,14 +720,16 @@
     {
         "entity": "/lens",
         "type": "mttr::render::Pinhole_Lens",
-        "serialized": {}
+        "serialized": {
+            "focal_distance": 0.036
+        }
     },
     {
         "entity": "/film",
         "type": "mttr::render::Film",
         "serialized": {
-            "depth": 64,
-            "spp": 8192
+            "depth": 16,
+            "spp": 2097152
         }
     }
 ]

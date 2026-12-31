@@ -779,9 +779,9 @@
                 0.0
             ],
             "scaling": [
-                11.651670455932617,
-                11.651670455932617,
-                11.651670455932617
+                1000.0,
+                1.0,
+                1000.0
             ],
             "rotation": [
                 0.0,
@@ -4262,19 +4262,17 @@
                 1.1409112905665093,
                 2.946030511301836
             ],
-            "turbidity": 1.0,
+            "turbidity": 0.6,
+            "ozone": 1.2,
             "albedo": 0.2,
             "aperture": 0.1919,
-            "temperature": 114514,
             "intensity": 6
         }
     },
     {
         "entity": "/integrator",
         "type": "mttr::render::Radiative_Integrator",
-        "serialized": {
-            "volumetric": false
-        }
+        "serialized": {}
     },
     {
         "entity": "/sampler",
