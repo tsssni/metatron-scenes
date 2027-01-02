@@ -26,14 +26,14 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
+                -0.15,
                 0.0,
-                0.0,
-                0.0
+                0.0616
             ],
             "scaling": [
                 1.0,
-                1.0,
-                1.0
+                0.72,
+                0.72
             ],
             "rotation": [
                 0.0,
@@ -48,14 +48,14 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
+                -0.15,
                 0.0,
-                0.0,
-                0.0
+                0.0616
             ],
             "scaling": [
                 1.0,
-                1.0,
-                1.0
+                0.72,
+                0.72
             ],
             "rotation": [
                 0.0,
@@ -70,14 +70,14 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
+                -0.15,
                 0.0,
-                0.0,
-                0.0
+                0.0616
             ],
             "scaling": [
                 1.0,
-                1.0,
-                1.0
+                0.72,
+                0.72
             ],
             "rotation": [
                 0.0,
@@ -92,14 +92,14 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
+                -0.15,
                 0.0,
-                0.0,
-                0.0
+                0.0616
             ],
             "scaling": [
                 1.0,
-                1.0,
-                1.0
+                0.72,
+                0.72
             ],
             "rotation": [
                 0.0,
@@ -114,20 +114,20 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
-                0.0,
-                0.0,
-                0.0
+                -1.752,
+                -0.294,
+                1.739
             ],
             "scaling": [
-                1.0,
-                1.0,
-                1.0
+                0.9,
+                0.9,
+                0.9
             ],
             "rotation": [
+                -0.2235,
                 0.0,
-                -0.0,
-                0.0,
-                1.0
+                -0.2503,
+                0.942
             ]
         }
     },
@@ -141,9 +141,9 @@
                 0.19
             ],
             "scaling": [
-                1.0,
-                1.0,
-                1.0
+                0.75,
+                1.05,
+                0.75
             ],
             "rotation": [
                 0.0,
@@ -158,14 +158,14 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
-                -0.37,
+                -0.33,
                 0.0,
-                -0.35
+                -0.40
             ],
             "scaling": [
-                1.0,
-                1.0,
-                1.0
+                0.75,
+                1.05,
+                0.75
             ],
             "rotation": [
                 0.0,
@@ -180,20 +180,20 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
-                0.56,
+                0.54,
                 0.0,
-                -0.22
+                -0.25
             ],
             "scaling": [
-                1.0,
-                1.0,
-                1.0
+                0.75,
+                1.05,
+                0.75
             ],
             "rotation": [
                 0.0,
-                -0.1521233861899167,
+                -0.1175373974578377,
                 0.0,
-                0.9883615104677607
+                0.9930684569549263
             ]
         }
     },
@@ -202,20 +202,20 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
-                -0.8,
+                -0.82,
                 0.0,
-                0.85
+                0.90
             ],
             "scaling": [
-                1.0,
-                1.0,
-                1.0
+                0.92,
+                1.32,
+                0.92
             ],
             "rotation": [
                 0.0,
-                0.9702957262759965,
+                0.9762960071199334,
                 0.0,
-                0.24192189559966767
+                0.21643961393810288
             ]
         }
     },
@@ -224,20 +224,20 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
-                0.89,
+                0.90,
                 0.0,
-                0.7
+                0.78
             ],
             "scaling": [
-                1.0,
-                1.0,
-                1.0
+                0.92,
+                1.32,
+                0.92
             ],
             "rotation": [
                 0.0,
-                0.9876883405951378,
+                0.984807753012208,
                 0.0,
-                -0.1564344650402308
+                -0.17364817766693033
             ]
         }
     },
@@ -246,20 +246,20 @@
         "type": "mttr::render::Local_Transform",
         "serialized": {
             "translation": [
-                1.44,
+                1.48,
                 0.0,
-                -0.28
+                -0.34
             ],
             "scaling": [
-                1.0,
-                1.0,
-                1.0
+                0.92,
+                1.32,
+                0.92
             ],
             "rotation": [
                 0.0,
-                0.8746197071393959,
+                0.6427876096865393,
                 0.0,
-                -0.484809620246337
+                -0.766044443118978
             ]
         }
     },
@@ -270,7 +270,51 @@
             "translation": [
                 -1.28,
                 0.0,
-                -0.71
+                -0.72
+            ],
+            "scaling": [
+                0.92,
+                1.32,
+                0.92
+            ],
+            "rotation": [
+                0.0,
+                0.6293203910498374,
+                0.0,
+                0.7771459614569709
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/shape/air_bound",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.0,
+                0.275,
+                0.0
+            ],
+            "scaling": [
+                9.0,
+                0.375,
+                9.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    {
+        "entity": "/hierarchy/medium/air",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.0,
+                0.0,
+                0.0
             ],
             "scaling": [
                 1.0,
@@ -279,9 +323,9 @@
             ],
             "rotation": [
                 0.0,
-                0.788010753606722,
                 0.0,
-                0.6156614753256583
+                0.0,
+                1.0
             ]
         }
     },
@@ -290,13 +334,13 @@
         "type": "mttr::render::Look_At_Transform",
         "serialized": {
             "position": [
-                0.05,
-                2.72,
-                -2.62
+                0.02,
+                2.95,
+                -2.55
             ],
             "look_at": [
-                0.04,
-                0.06,
+                0.02,
+                0.05,
                 -0.02
             ],
             "up": [
@@ -312,9 +356,9 @@
         "serialized": {
             "type": "albedo",
             "rgb": [
-                0.24,
-                0.24,
-                0.25
+                0.42,
+                0.408,
+                0.42
             ]
         }
     },
@@ -324,9 +368,9 @@
         "serialized": {
             "type": "albedo",
             "rgb": [
-                0.85,
-                0.85,
-                0.85
+                0.92,
+                0.92,
+                0.92
             ]
         }
     },
@@ -348,9 +392,9 @@
         "serialized": {
             "type": "illuminant",
             "rgb": [
-                30000.0,
-                30000.0,
-                30000.0
+                6500000.0,
+                6500000.0,
+                6500000.0
             ]
         }
     },
@@ -360,9 +404,9 @@
         "serialized": {
             "type": "illuminant",
             "rgb": [
-                2.2,
-                2.2,
-                2.2
+                15.2,
+                14.9,
+                15.3
             ]
         }
     },
@@ -378,6 +422,30 @@
         "type": "mttr::render::Discrete_Spectrum",
         "serialized": {
             "path": "spectra/glass.eta.dspd"
+        }
+    },
+    {
+        "entity": "/spectrum/air_sigma_s",
+        "type": "mttr::render::Constant_Spectrum",
+        "serialized": {
+            "x": 0.1
+        }
+    },
+    {
+        "entity": "/medium/air",
+        "type": "mttr::render::Homogeneous_Medium",
+        "serialized": {
+            "phase": {
+                "g": 0.15
+            },
+            "sigma_s": "/spectrum/air_sigma_s"
+        }
+    },
+    {
+        "entity": "/shape/box",
+        "type": "mttr::render::Mesh",
+        "serialized": {
+            "path": "model/box.mttrmesh"
         }
     },
     {
@@ -455,10 +523,10 @@
         "type": "mttr::render::Constant_Vector_Texture",
         "serialized": {
             "x": [
-                0.28,
-                0.28,
-                0.28,
-                0.28
+                0.26,
+                0.26,
+                0.26,
+                0.26
             ]
         }
     },
@@ -584,12 +652,30 @@
         }
     },
     {
+        "entity": "/material/air",
+        "type": "mttr::render::Interface_Material",
+        "serialized": {}
+    },
+    {
+        "entity": "/divider/air_bound",
+        "type": "mttr::render::Divider",
+        "serialized": {
+            "shape": "/shape/box",
+            "material": "/material/air",
+            "int_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/air_bound",
+            "int_to_render": "/hierarchy/medium/air"
+        }
+    },
+    {
         "entity": "/divider/table",
         "type": "mttr::render::Divider",
         "serialized": {
             "shape": "/shape/table",
             "material": "/material/table",
-            "local_to_render": "/hierarchy/shape/table"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/table",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -598,7 +684,9 @@
         "serialized": {
             "shape": "/shape/tube",
             "material": "/material/tube",
-            "local_to_render": "/hierarchy/shape/tube"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/tube",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -607,7 +695,9 @@
         "serialized": {
             "shape": "/shape/nozzle",
             "material": "/material/nozzle",
-            "local_to_render": "/hierarchy/shape/nozzle"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/nozzle",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -616,7 +706,9 @@
         "serialized": {
             "shape": "/shape/baffle",
             "material": "/material/baffle",
-            "local_to_render": "/hierarchy/shape/baffle"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/baffle",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -625,7 +717,9 @@
         "serialized": {
             "shape": "/shape/beam_light",
             "material": "/material/beam_light",
-            "local_to_render": "/hierarchy/shape/beam_light"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/beam_light",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -643,7 +737,9 @@
         "serialized": {
             "shape": "/shape/prism",
             "material": "/material/prism",
-            "local_to_render": "/hierarchy/shape/prism1"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/prism1",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -652,7 +748,9 @@
         "serialized": {
             "shape": "/shape/prism",
             "material": "/material/prism",
-            "local_to_render": "/hierarchy/shape/prism2"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/prism2",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -661,7 +759,9 @@
         "serialized": {
             "shape": "/shape/prism",
             "material": "/material/prism",
-            "local_to_render": "/hierarchy/shape/prism3"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/prism3",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -670,7 +770,9 @@
         "serialized": {
             "shape": "/shape/card",
             "material": "/material/card",
-            "local_to_render": "/hierarchy/shape/card1"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/card1",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -679,7 +781,9 @@
         "serialized": {
             "shape": "/shape/card",
             "material": "/material/card",
-            "local_to_render": "/hierarchy/shape/card2"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/card2",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -688,7 +792,9 @@
         "serialized": {
             "shape": "/shape/card",
             "material": "/material/card",
-            "local_to_render": "/hierarchy/shape/card3"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/card3",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
@@ -697,14 +803,17 @@
         "serialized": {
             "shape": "/shape/card",
             "material": "/material/card",
-            "local_to_render": "/hierarchy/shape/card4"
+            "ext_medium": "/medium/air",
+            "local_to_render": "/hierarchy/shape/card4",
+            "ext_to_render": "/hierarchy/medium/air"
         }
     },
     {
         "entity": "/integrator",
         "type": "mttr::render::Radiative_Integrator",
         "serialized": {
-            "emissive": true
+            "emissive": true,
+            "volumetric": true
         }
     },
     {
@@ -721,14 +830,62 @@
         "entity": "/lens",
         "type": "mttr::render::Pinhole_Lens",
         "serialized": {
-            "focal_distance": 0.036
+            "focal_distance": 0.038
+        }
+    },
+    {
+        "entity": "/hierarchy/light/env",
+        "type": "mttr::render::Local_Transform",
+        "serialized": {
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    {
+        "entity": "/spectrum/env",
+        "type": "mttr::render::Rgb_Spectrum",
+        "serialized": {
+            "type": "illuminant",
+            "rgb": [
+                0.075,
+                0.073,
+                0.076
+            ]
+        }
+    },
+    {
+        "entity": "/texture/env",
+        "type": "mttr::render::Constant_Spectrum_Texture",
+        "serialized": {
+            "x": "/spectrum/env"
+        }
+    },
+    {
+        "entity": "/hierarchy/light/env",
+        "type": "mttr::render::Infinite_Light",
+        "serialized": {
+            "emission": "/texture/env"
         }
     },
     {
         "entity": "/film",
         "type": "mttr::render::Film",
         "serialized": {
-            "depth": 16,
+            "depth": 20,
             "spp": 2097152
         }
     }
